@@ -1,0 +1,48 @@
+
+# AI Assistant Rules
+.clinerules/byterover-rules.md
+.kilocode/rules/byterover-rules.md
+.roo/rules/byterover-rules.md
+.windsurf/rules/byterover-rules.md
+.cursor/rules/byterover-rules.mdc
+.kiro/steering/byterover-rules.md
+.qoder/rules/byterover-rules.md
+.augment/rules/byterover-rules.md
+
+# Project Documentation (keeping private for now)
+PRD.md
+instructions.md
+
+# Sensitive Files - Credentials and API Keys
+*.env
+*.env.local
+*.env.production
+.env*
+config/credentials.json
+config/secrets.json
+credentials/
+secrets/
+**/credentials/**
+**/secrets/**
+
+# Personal Information Files
+personal_data.json
+user_credentials.txt
+login_info.*
+
+# Logs that might contain sensitive data
+logs/
+*.log
+debug.log
+error.log
+
+# Database files that might contain personal data
+*.db
+*.sqlite
+*.sqlite3
+
+# Backup files
+*.bak
+*.backup
+*~
+
